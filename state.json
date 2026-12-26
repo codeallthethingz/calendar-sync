@@ -1,18 +1,18 @@
 {
   "legal": {
-    "syncToken": "CJ_Nv7qO6JgDEJ_Nv7qO6JgDGAEg1Obx5wMo1Obx5wM=",
-    "lastFullSync": "2026-11-26T16:56:44.434051624Z"
+    "syncToken": "CJ_Nv7qO6JgDEJ_Nv7qO6JgDGAEgp4OD8wMop4OD8wM=",
+    "lastFullSync": "2026-12-26T17:41:04.054028081Z"
   },
   "massage": {
     "syncToken": "CN_gh6LsqZgDEN_gh6LsqZgDGAEgp4OD8wMop4OD8wM=",
     "lastFullSync": "2026-12-23T19:00:14.287823145Z"
   },
   "will": {
-    "syncToken": "CO-x-8L66pgDEO-x-8L66pgDGAEg1Obx5wMo1Obx5wM=",
-    "lastFullSync": "2026-11-26T16:56:28.516505741Z"
+    "syncToken": "CO-x-8L66pgDEO-x-8L66pgDGAEgp4OD8wMop4OD8wM=",
+    "lastFullSync": "2026-12-26T17:40:51.751054753Z"
   },
   "work": {
-    "syncToken": "CM_x3e_m8JgDEM_x3e_m8JgDGAog1Obx5wMo1Obx5wM=",
-    "lastFullSync": "2026-11-26T16:56:45.852799163Z"
+    "syncToken": "CJ_pzN_J8ZgDEJ_pzN_J8ZgDGAogp4OD8wMop4OD8wM=",
+    "lastFullSync": "2026-12-26T17:41:04.753518934Z"
   }
 }
